@@ -30,3 +30,9 @@ A ferramenta de inteligência artificial utilizada no projeto serviu como apoio 
 ## 🚀 Acesse o projeto
 
 Você pode visualizar a aplicação no ar clicando [aqui](https://biblioteca-ntt-data.netlify.app/).
+
+## 🧪 Qualidade e Testes (QA)
+
+Este projeto também é utilizado como laboratório prático para meus estudos em **Quality Assurance (QA)**, onde aplico testes manuais, elaboração de cenários (funcionais, negativos e de segurança) e registro de defeitos em uma aplicação real.
+
+- [Ver Casos de Teste](qa/casos-de-teste.md)
